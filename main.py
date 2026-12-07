@@ -5,11 +5,7 @@ import os
 import sys
 from pathlib import Path
 
-LINE = (
-    "We don't have tech debt \u2014 we have a 'temporary' 2019 CSV import "
-    "that now runs payroll for 400 people, guarded only by one comment: "
-    "'do not touch after 6pm.'"
-)
+LINE = "Our codebase has one load-bearing comment: 'temporary, 2019.' It runs payroll for 400 people."
 
 
 def output_dir() -> Path:
